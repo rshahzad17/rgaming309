@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="RGaming309 - High-energy gaming content: intense gameplay, next-gen graphics, epic walkthroughs, and official trailers. Portfolio, services, and press releases for game releases.">
   <meta name="keywords" content="RGaming309, gaming, trailers, gameplay, Call of Duty, Next-Gen, walkthroughs, Onimusha, Phantom Blade Zero, Assassin's Creed">
-  <title>RGaming309 - Gaming Content & Press Releases</title>
+  <title>RGaming309 - Gaming Content &amp; Press Releases</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="logo.png">
   <script src="https://cdn.jsdelivr.net/npm/@gsap/gsap@3.12.5/gsap.min.js" defer></script>
@@ -50,6 +50,7 @@
       cursor: pointer;
       font-size: 13px;
       font-weight: 600;
+      font-family: inherit;
     }
     #rg-cookie-accept {
       background: #2563eb;
@@ -60,19 +61,38 @@
       background: transparent;
       color: #e5e7eb;
     }
-    #rg-cookie-terms {
+    .rg-cookie-terms-link {
       font-size: 12px;
       opacity: 0.8;
+      color: #93c5fd;
+    }
+
+    /* Fallback tile shown when logo.png is missing */
+    .about-img-placeholder { display: none; }
+    .about-img.no-logo .about-img-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      font-weight: 700;
+    }
+
+    /* Keyboard focus visibility */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid #2563eb;
+      outline-offset: 2px;
     }
   </style>
 </head>
 <body>
 
   <!-- Navigation -->
-  <!-- UPDATED: Links are now active and styled correctly in the navbar -->
   <nav class="nav" id="nav">
     <div class="nav-container">
-      <a href="#" class="nav-logo">
+      <a href="#home" class="nav-logo">
         <img src="logo.png" alt="RGaming309 logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
         <span class="logo-text" style="display:none">RGAMING309</span>
       </a>
@@ -83,215 +103,216 @@
         <li><a href="#clients" class="nav-link">Clients</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
 
-  <!-- Hero -->
-  <header class="hero" id="home">
-    <div class="hero-bg"></div>
-    <div class="hero-content">
-      <!-- UPDATED: Logo + Text in one line, Logo is larger -->
-      <div class="hero-title-wrapper">
-        <img src="logo.png" alt="RGaming309" class="hero-logo large-logo" onerror="this.style.display='none';">
-        <h1 class="hero-title">RGAMING309</h1>
-      </div>
-      <p class="hero-subtitle">Your Ultimate Destination for High-Energy Gaming Content</p>
-      <p class="hero-desc">Intense gameplay. Next-gen graphics. Epic walkthroughs. Official trailers. The latest and greatest in gaming — Call of Duty, futuristic adventures, and more.</p>
-      <div class="hero-btns">
-        <a href="#portfolio" class="btn btn-primary">View Work</a>
-        <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener" class="btn btn-outline">Watch Channel</a>
-      </div>
-    </div>
-  </header>
+  <main id="main">
 
-  <!-- About -->
-  <!-- UPDATED: Removed the "Established" stats counter section -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>Welcome to <strong>RGaming309</strong> — your ultimate destination for high-energy gaming content. Whether you're here for intense gameplay, next-gen graphics, or epic walkthroughs, we've got you covered.</p>
-          <p>We dive into the latest and greatest in the world of gaming, featuring next-gen titles, futuristic adventures, and much more.</p>
-          <p>From official trailers to full playthroughs, <strong>RGaming309</strong> brings studio-quality coverage to fans who want to see the newest titles in action.</p>
-          <!-- Stats Counter Removed -->
+    <!-- Hero -->
+    <header class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="hero-title-wrapper">
+          <img src="logo.png" alt="RGaming309" class="hero-logo large-logo" onerror="this.style.display='none';">
+          <h1 class="hero-title">RGAMING309</h1>
         </div>
-        <div class="about-img">
-          <img src="logo.png" alt="RGaming309" onerror="this.parentElement.classList.add('no-logo');">
-          <div class="about-img-placeholder" style="display:none">R</div>
+        <p class="hero-subtitle">Your Ultimate Destination for High-Energy Gaming Content</p>
+        <p class="hero-desc">Intense gameplay. Next-gen graphics. Epic walkthroughs. Official trailers. The latest and greatest in gaming — Call of Duty, futuristic adventures, and more.</p>
+        <div class="hero-btns">
+          <a href="#portfolio" class="btn btn-primary">View Work</a>
+          <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Watch Channel</a>
         </div>
       </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- Portfolio -->
-  <section id="portfolio" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">Portfolio</h2>
-      <p class="section-sub">Latest trailers, gameplay, and press content</p>
-      <div class="portfolio-grid">
-
-        <!-- Video 1 -->
-        <div class="portfolio-card">
-          <div class="portfolio-thumb">
-            <img src="https://i.ytimg.com/vi/KFw4P3DJl3w/hqdefault.jpg" alt="Dying Light The Beast Walkthrough Part 1" loading="lazy">
-            <div class="portfolio-play">▶</div>
-            <span class="portfolio-cat">Walkthrough</span>
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Welcome to <strong>RGaming309</strong> — your ultimate destination for high-energy gaming content. Whether you're here for intense gameplay, next-gen graphics, or epic walkthroughs, we've got you covered.</p>
+            <p>We dive into the latest and greatest in the world of gaming, featuring next-gen titles, futuristic adventures, and much more.</p>
+            <p>From official trailers to full playthroughs, <strong>RGaming309</strong> brings studio-quality coverage to fans who want to see the newest titles in action.</p>
           </div>
-          <div class="portfolio-info">
-            <h3>Dying Light: The Beast – Restored Land</h3>
-            <p>Walkthrough Part 1 – Rise and Shine</p>
-            <a href="https://www.youtube.com/watch?v=KFw4P3DJl3w" target="_blank" rel="noopener" class="portfolio-link">Watch ▶</a>
+          <div class="about-img">
+            <img src="logo.png" alt="RGaming309" onerror="this.hidden=true; this.parentElement.classList.add('no-logo');">
+            <div class="about-img-placeholder" aria-hidden="true">R</div>
           </div>
-        </div>
-
-        <!-- Video 2 -->
-        <div class="portfolio-card">
-          <div class="portfolio-thumb">
-            <img src="https://i.ytimg.com/vi/CBmxsiNNRRk/hqdefault.jpg" alt="Assassin's Creed Mirage 4K Gameplay" loading="lazy">
-            <div class="portfolio-play">▶</div>
-            <span class="portfolio-cat">Gameplay</span>
-          </div>
-          <div class="portfolio-info">
-            <h3>Assassin's Creed Mirage</h3>
-            <p>4K 60fps – Full Gameplay – No Commentary</p>
-            <a href="https://www.youtube.com/watch?v=CBmxsiNNRRk" target="_blank" rel="noopener" class="portfolio-link">Watch ▶</a>
-          </div>
-        </div>
-
-        <!-- Video 3 -->
-        <div class="portfolio-card">
-          <div class="portfolio-thumb">
-            <img src="https://i.ytimg.com/vi/7Z2vveuHGbM/hqdefault.jpg" alt="Resident Evil Requiem Walkthrough Part 18" loading="lazy">
-            <div class="portfolio-play">▶</div>
-            <span class="portfolio-cat">Walkthrough</span>
-          </div>
-          <div class="portfolio-info">
-            <h3>Resident Evil: Requiem</h3>
-            <p>Walkthrough Part 18 – Grace – Orphanage, Raccoon City</p>
-            <a href="https://www.youtube.com/watch?v=7Z2vveuHGbM" target="_blank" rel="noopener" class="portfolio-link">Watch ▶</a>
-          </div>
-        </div>
-
-        <!-- Video 4 -->
-        <div class="portfolio-card">
-          <div class="portfolio-thumb">
-            <img src="https://i.ytimg.com/vi/OtQ9wEiIlxs/hqdefault.jpg" alt="Elden Ring Malenia Boss Fight" loading="lazy">
-            <div class="portfolio-play">▶</div>
-            <span class="portfolio-cat">Boss Fight</span>
-          </div>
-          <div class="portfolio-info">
-            <h3>Elden Ring – Malenia</h3>
-            <p>Blade of Miquella & Goddess of Rot – Boss Fight</p>
-            <a href="https://www.youtube.com/watch?v=OtQ9wEiIlxs" target="_blank" rel="noopener" class="portfolio-link">Watch ▶</a>
-          </div>
-        </div>
-
-        <!-- Video 5 -->
-        <div class="portfolio-card">
-          <div class="portfolio-thumb">
-            <img src="https://i.ytimg.com/vi/VLMX9NTiW8I/hqdefault.jpg" alt="Directive 8020 Episode 4 Dragnet" loading="lazy">
-            <div class="portfolio-play">▶</div>
-            <span class="portfolio-cat">Walkthrough</span>
-          </div>
-          <div class="portfolio-info">
-            <h3>Directive 8020</h3>
-            <p>Episode 4 – Dragnet – Full Walkthrough</p>
-            <a href="https://www.youtube.com/watch?v=VLMX9NTiW8I" target="_blank" rel="noopener" class="portfolio-link">Watch ▶</a>
-          </div>
-        </div>
-
-        <!-- Video 6 -->
-        <div class="portfolio-card">
-          <div class="portfolio-thumb">
-            <img src="https://i.ytimg.com/vi/sWtExcH1KMY/hqdefault.jpg" alt="Dying Light The Beast Survival Mode" loading="lazy">
-            <div class="portfolio-play">▶</div>
-            <span class="portfolio-cat">Gameplay</span>
-          </div>
-          <div class="portfolio-info">
-            <h3>Dying Light: The Beast</h3>
-            <p>Full Gameplay – Survival Mode – No Commentary</p>
-            <a href="https://www.youtube.com/watch?v=sWtExcH1KMY" target="_blank" rel="noopener" class="portfolio-link">Watch ▶</a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Services -->
-  <section id="services" class="section">
-    <div class="container">
-      <h2 class="section-title">Services</h2>
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon">🎬</div>
-          <h3>Official Trailers</h3>
-          <p>High-quality official trailers and announcements for game releases, presented in stunning HD.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🎮</div>
-          <h3>Gameplay Coverage</h3>
-          <p>Full gameplay and walkthroughs from launch titles and next-gen releases.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">📰</div>
-          <h3>Press Releases</h3>
-          <p>Dedicated space for game release announcements, launch content, and industry updates.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">📈</div>
-          <h3>Content Marketing</h3>
-          <p>Engaging gaming content that reaches fans and drives engagement across platforms.</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Clients -->
-  <section id="clients" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title">Clients</h2>
-      <p class="section-sub">Game titles covered & featured</p>
-      <div class="clients-grid">
-        <div class="client-card"><span class="client-logo-text">Call of Duty</span><p>Modern Warfare · Next-Gen</p></div>
-        <div class="client-card"><span class="client-logo-text">Elden Ring</span><p>FromSoftware · Action RPG</p></div>
-        <div class="client-card"><span class="client-logo-text">Assassin's Creed</span><p>Mirage · Black Flag Resynced · Mirage</p></div>
-        <div class="client-card"><span class="client-logo-text">Resident Evil</span><p>Requiem · Capcom</p></div>
-        <div class="client-card"><span class="client-logo-text">Dying Light</span><p>The Beast · Techland</p></div>
-        <div class="client-card"><span class="client-logo-text">Onimusha</span><p>Way of the Sword · Capcom</p></div>
-        <div class="client-card"><span class="client-logo-text">Phantom Blade</span><p>Phantom Blade Zero · Neowiz</p></div>
-        <div class="client-card"><span class="client-logo-text">Directive 8020</span><p>Strategy RPG · Next-Gen</p></div>
+    <!-- Portfolio -->
+    <section id="portfolio" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Portfolio</h2>
+        <p class="section-sub">Latest trailers, gameplay, and press content</p>
+        <div class="portfolio-grid">
+
+          <!-- Video 1 -->
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="https://i.ytimg.com/vi/KFw4P3DJl3w/hqdefault.jpg" alt="Dying Light The Beast Walkthrough Part 1" loading="lazy">
+              <div class="portfolio-play" aria-hidden="true">▶</div>
+              <span class="portfolio-cat">Walkthrough</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Dying Light: The Beast – Restored Land</h3>
+              <p>Walkthrough Part 1 – Rise and Shine</p>
+              <a href="https://www.youtube.com/watch?v=KFw4P3DJl3w" target="_blank" rel="noopener noreferrer" class="portfolio-link">Watch ▶</a>
+            </div>
+          </article>
+
+          <!-- Video 2 -->
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="https://i.ytimg.com/vi/CBmxsiNNRRk/hqdefault.jpg" alt="Assassin's Creed Mirage 4K Gameplay" loading="lazy">
+              <div class="portfolio-play" aria-hidden="true">▶</div>
+              <span class="portfolio-cat">Gameplay</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Assassin's Creed Mirage</h3>
+              <p>4K 60fps – Full Gameplay – No Commentary</p>
+              <a href="https://www.youtube.com/watch?v=CBmxsiNNRRk" target="_blank" rel="noopener noreferrer" class="portfolio-link">Watch ▶</a>
+            </div>
+          </article>
+
+          <!-- Video 3 -->
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="https://i.ytimg.com/vi/7Z2vveuHGbM/hqdefault.jpg" alt="Resident Evil Requiem Walkthrough Part 18" loading="lazy">
+              <div class="portfolio-play" aria-hidden="true">▶</div>
+              <span class="portfolio-cat">Walkthrough</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Resident Evil: Requiem</h3>
+              <p>Walkthrough Part 18 – Grace – Orphanage, Raccoon City</p>
+              <a href="https://www.youtube.com/watch?v=7Z2vveuHGbM" target="_blank" rel="noopener noreferrer" class="portfolio-link">Watch ▶</a>
+            </div>
+          </article>
+
+          <!-- Video 4 -->
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="https://i.ytimg.com/vi/OtQ9wEiIlxs/hqdefault.jpg" alt="Elden Ring Malenia Boss Fight" loading="lazy">
+              <div class="portfolio-play" aria-hidden="true">▶</div>
+              <span class="portfolio-cat">Boss Fight</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Elden Ring – Malenia</h3>
+              <p>Blade of Miquella &amp; Goddess of Rot – Boss Fight</p>
+              <a href="https://www.youtube.com/watch?v=OtQ9wEiIlxs" target="_blank" rel="noopener noreferrer" class="portfolio-link">Watch ▶</a>
+            </div>
+          </article>
+
+          <!-- Video 5 -->
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="https://i.ytimg.com/vi/VLMX9NTiW8I/hqdefault.jpg" alt="Directive 8020 Episode 4 Dragnet" loading="lazy">
+              <div class="portfolio-play" aria-hidden="true">▶</div>
+              <span class="portfolio-cat">Walkthrough</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Directive 8020</h3>
+              <p>Episode 4 – Dragnet – Full Walkthrough</p>
+              <a href="https://www.youtube.com/watch?v=VLMX9NTiW8I" target="_blank" rel="noopener noreferrer" class="portfolio-link">Watch ▶</a>
+            </div>
+          </article>
+
+          <!-- Video 6 -->
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="https://i.ytimg.com/vi/sWtExcH1KMY/hqdefault.jpg" alt="Dying Light The Beast Survival Mode" loading="lazy">
+              <div class="portfolio-play" aria-hidden="true">▶</div>
+              <span class="portfolio-cat">Gameplay</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Dying Light: The Beast</h3>
+              <p>Full Gameplay – Survival Mode – No Commentary</p>
+              <a href="https://www.youtube.com/watch?v=sWtExcH1KMY" target="_blank" rel="noopener noreferrer" class="portfolio-link">Watch ▶</a>
+            </div>
+          </article>
+
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact -->
-  <section id="contact" class="section">
-    <div class="container">
-      <h2 class="section-title">Contact</h2>
-      <p class="section-sub">Let's work together on your next gaming project</p>
-      <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-        <input type="hidden" name="access_key" value="6bb87a58-6140-4d39-9006-2620a9e2702a">
-        <div class="form-group">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" required placeholder="Your Name">
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">🎬</div>
+            <h3>Official Trailers</h3>
+            <p>High-quality official trailers and announcements for game releases, presented in stunning HD.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">🎮</div>
+            <h3>Gameplay Coverage</h3>
+            <p>Full gameplay and walkthroughs from launch titles and next-gen releases.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">📰</div>
+            <h3>Press Releases</h3>
+            <p>Dedicated space for game release announcements, launch content, and industry updates.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon" aria-hidden="true">📈</div>
+            <h3>Content Marketing</h3>
+            <p>Engaging gaming content that reaches fans and drives engagement across platforms.</p>
+          </div>
         </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required placeholder="Your Email">
+      </div>
+    </section>
+
+    <!-- Clients -->
+    <section id="clients" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Clients</h2>
+        <p class="section-sub">Game titles covered &amp; featured</p>
+        <div class="clients-grid">
+          <div class="client-card"><span class="client-logo-text">Call of Duty</span><p>Modern Warfare · Next-Gen</p></div>
+          <div class="client-card"><span class="client-logo-text">Elden Ring</span><p>FromSoftware · Action RPG</p></div>
+          <div class="client-card"><span class="client-logo-text">Assassin's Creed</span><p>Mirage · Black Flag Resynced</p></div>
+          <div class="client-card"><span class="client-logo-text">Resident Evil</span><p>Requiem · Capcom</p></div>
+          <div class="client-card"><span class="client-logo-text">Dying Light</span><p>The Beast · Techland</p></div>
+          <div class="client-card"><span class="client-logo-text">Onimusha</span><p>Way of the Sword · Capcom</p></div>
+          <div class="client-card"><span class="client-logo-text">Phantom Blade</span><p>Phantom Blade Zero · S-Game</p></div>
+          <div class="client-card"><span class="client-logo-text">Directive 8020</span><p>Supermassive Games · Survival Horror</p></div>
         </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" required rows="5" placeholder="Your Message"></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary">Submit Form</button>
-      </form>
-    </div>
-  </section>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">Let's work together on your next gaming project</p>
+        <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+          <input type="hidden" name="access_key" value="6bb87a58-6140-4d39-9006-2620a9e2702a">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your Name" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="Your Email" autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required rows="5" placeholder="Your Message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Form</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
 
   <!-- Footer -->
   <footer class="footer">
@@ -313,7 +334,7 @@
         </div>
         <div class="footer-social">
           <h4>Social</h4>
-          <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener" class="social-link">YouTube</a>
+          <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener noreferrer" class="social-link">YouTube</a>
         </div>
       </div>
       <div class="footer-bottom">
@@ -323,21 +344,70 @@
   </footer>
 
   <!-- Cookie Banner -->
-  <div id="rg-cookie-banner" role="dialog" aria-modal="false">
+  <div id="rg-cookie-banner" role="region" aria-label="Cookie consent">
     <p>We use cookies to enhance your experience. By using our site, you agree to our <a href="terms.html" id="rg-cookie-terms" class="rg-cookie-terms-link">Terms of Use</a>.</p>
     <div class="rg-cookie-actions">
-      <button class="rg-cookie-btn rg-cookie-btn--accept" id="rg-cookie-accept">Accept</button>
-      <button class="rg-cookie-btn rg-cookie-btn--decline" id="rg-cookie-decline">Decline</button>
+      <button type="button" class="rg-cookie-btn rg-cookie-btn--accept" id="rg-cookie-accept">Accept</button>
+      <button type="button" class="rg-cookie-btn rg-cookie-btn--decline" id="rg-cookie-decline">Decline</button>
     </div>
   </div>
 
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QMR746NJ91"></script>
+  <!-- Cookie consent + consent-gated analytics -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-QMR746NJ91');
+    (function () {
+      var STORAGE_KEY = 'rg-cookie-consent';
+      var GA_ID = 'G-QMR746NJ91';
+      var banner = document.getElementById('rg-cookie-banner');
+      var acceptBtn = document.getElementById('rg-cookie-accept');
+      var declineBtn = document.getElementById('rg-cookie-decline');
+      var gaLoaded = false;
+
+      if (!banner || !acceptBtn || !declineBtn) return;
+
+      function readConsent() {
+        try { return localStorage.getItem(STORAGE_KEY); } catch (e) { return null; }
+      }
+
+      function writeConsent(value) {
+        try { localStorage.setItem(STORAGE_KEY, value); } catch (e) { /* storage blocked */ }
+      }
+
+      function loadAnalytics() {
+        if (gaLoaded) return;
+        gaLoaded = true;
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', GA_ID);
+
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+        document.head.appendChild(s);
+      }
+
+      function choose(value) {
+        writeConsent(value);
+        banner.classList.remove('is-visible');
+        if (value === 'accepted') loadAnalytics();
+      }
+
+      acceptBtn.addEventListener('click', function () { choose('accepted'); });
+      declineBtn.addEventListener('click', function () { choose('declined'); });
+
+      var stored = readConsent();
+      if (stored === 'accepted') {
+        loadAnalytics();
+      } else if (stored !== 'declined') {
+        banner.classList.add('is-visible');
+      }
+    })();
+  </script>
+
+  <!-- Footer year -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 
   <script src="script.js"></script>
