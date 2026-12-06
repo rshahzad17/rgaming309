@@ -69,15 +69,13 @@
 <body>
 
   <!-- Navigation -->
+  <!-- UPDATED: Links are now active and styled correctly in the navbar -->
   <nav class="nav" id="nav">
     <div class="nav-container">
       <a href="#" class="nav-logo">
         <img src="logo.png" alt="RGaming309 logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
         <span class="logo-text" style="display:none">RGAMING309</span>
       </a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#about" class="nav-link">About</a></li>
         <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
@@ -85,6 +83,9 @@
         <li><a href="#clients" class="nav-link">Clients</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </nav>
 
@@ -107,6 +108,7 @@
   </header>
 
   <!-- About -->
+  <!-- UPDATED: Removed the "Established" stats counter section -->
   <section id="about" class="section">
     <div class="container">
       <h2 class="section-title">About Me</h2>
@@ -115,20 +117,7 @@
           <p>Welcome to <strong>RGaming309</strong> — your ultimate destination for high-energy gaming content. Whether you're here for intense gameplay, next-gen graphics, or epic walkthroughs, we've got you covered.</p>
           <p>We dive into the latest and greatest in the world of gaming, featuring next-gen titles, futuristic adventures, and much more.</p>
           <p>From official trailers to full playthroughs, <strong>RGaming309</strong> brings studio-quality coverage to fans who want to see the newest titles in action.</p>
-          <div class="about-stats">
-            <div class="stat">
-              <span class="stat-num" data-target="2021">0</span>
-              <span class="stat-label">Established</span>
-            </div>
-            <div class="stat">
-              <span class="stat-num" data-target="100">0</span>
-              <span class="stat-label">Videos</span>
-            </div>
-            <div class="stat">
-              <span class="stat-num" data-target="1080">0</span>
-              <span class="stat-label">p HD</span>
-            </div>
-          </div>
+          <!-- Stats Counter Removed -->
         </div>
         <div class="about-img">
           <img src="logo.png" alt="RGaming309" onerror="this.parentElement.classList.add('no-logo');">
@@ -273,9 +262,9 @@
         <div class="client-card"><span class="client-logo-text">Assassin's Creed</span><p>Mirage · Black Flag Resynced · Mirage</p></div>
         <div class="client-card"><span class="client-logo-text">Resident Evil</span><p>Requiem · Capcom</p></div>
         <div class="client-card"><span class="client-logo-text">Dying Light</span><p>The Beast · Techland</p></div>
-        <div class="client-card"><span class="client-logo-text">Directive 8020</span><p>Sci-Fi · Remedy</p></div>
-        <div class="client-card"><span class="client-logo-text">Onimusha</span><p>Way of the Sword · Action</p></div>
-        <div class="client-card"><span class="client-logo-text">Phantom Blade</span><p>Zero · Action RPG</p></div>
+        <div class="client-card"><span class="client-logo-text">Onimusha</span><p>Way of the Sword · Capcom</p></div>
+        <div class="client-card"><span class="client-logo-text">Phantom Blade</span><p>Phantom Blade Zero · Neowiz</p></div>
+        <div class="client-card"><span class="client-logo-text">Directive 8020</span><p>Strategy RPG · Next-Gen</p></div>
       </div>
     </div>
   </section>
@@ -284,27 +273,23 @@
   <section id="contact" class="section">
     <div class="container">
       <h2 class="section-title">Contact</h2>
-      <div class="contact-grid">
-        <div class="contact-info">
-          <p>Get in touch for press releases, game release coverage, collaborations, or content opportunities.</p>
-          <ul class="contact-list">
-            <li><span>📧</span> <a href="mailto:contact@rgaming309.com">contact@rgaming309.com</a></li>
-            <li><span>📺</span> <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener">YouTube</a></li>
-          </ul>
+      <p class="section-sub">Let's work together on your next gaming project</p>
+      <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+        <input type="hidden" name="access_key" value="6bb87a58-6140-4d39-9006-2620a9e2702a">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Your Name">
         </div>
-        
-        <!-- Form -->
-        <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-          <input type="hidden" name="access_key" value="6bb87a58-6140-4d39-9006-2620a9e2702a">
-          <input type="text" name="name" id="formName" placeholder="Your Name" required>
-          <input type="email" name="email" id="formEmail" placeholder="Your Email" required>
-          <input type="text" name="subject" id="formSubject" placeholder="Subject">
-          <textarea name="message" id="formMessage" rows="5" placeholder="Your Message" required></textarea>
-          <button type="submit" class="btn btn-primary">Send Message</button>
-          <p id="formStatus" class="form-status"></p>
-        </form>
-
-      </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="Your Email">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required rows="5" placeholder="Your Message"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit Form</button>
+      </form>
     </div>
   </section>
 
@@ -313,105 +298,48 @@
     <div class="container">
       <div class="footer-content">
         <div class="footer-brand">
-          <img src="logo.png" alt="RGaming309" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-          <span class="logo-text" style="display:none">RGAMING309</span>
+          <img src="logo.png" alt="RGaming309" class="footer-logo" onerror="this.style.display='none';">
+          <p class="footer-text">Your ultimate destination for high-energy gaming content.</p>
         </div>
-        <p class="footer-tagline">High-Energy Gaming Content · Trailers · Walkthroughs · Press Releases</p>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#clients">Clients</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
         <div class="footer-social">
-          <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener">YouTube</a>
-          <a href="terms.html" target="_blank" rel="noopener">Terms of Use</a>
+          <h4>Social</h4>
+          <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener" class="social-link">YouTube</a>
         </div>
-        <p class="footer-copy">© <span id="year"></span> RGaming309. All rights reserved.</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> RGaming309. All rights reserved.</p>
       </div>
     </div>
   </footer>
 
-  <!-- Cookie Banner Markup -->
-  <div id="rg-cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">
-    <p>
-      This site uses cookies and analytics to measure traffic on rgaming309.com. Choose whether to allow analytics cookies.
-    </p>
+  <!-- Cookie Banner -->
+  <div id="rg-cookie-banner" role="dialog" aria-modal="false">
+    <p>We use cookies to enhance your experience. By using our site, you agree to our <a href="terms.html" id="rg-cookie-terms" class="rg-cookie-terms-link">Terms of Use</a>.</p>
     <div class="rg-cookie-actions">
-      <button id="rg-cookie-decline" class="rg-cookie-btn" type="button">Decline</button>
-      <button id="rg-cookie-accept" class="rg-cookie-btn" type="button">Accept</button>
-      <a href="terms.html" id="rg-cookie-terms" class="rg-cookie-btn">Terms of Use</a>
+      <button class="rg-cookie-btn rg-cookie-btn--accept" id="rg-cookie-accept">Accept</button>
+      <button class="rg-cookie-btn rg-cookie-btn--decline" id="rg-cookie-decline">Decline</button>
     </div>
   </div>
 
-  <!-- Google Analytics 4 + Consent Logic -->
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QMR746NJ91"></script>
   <script>
-    (function () {
-      const GA_MEASUREMENT_ID = " G-QMR746NJ91"; // Replace with your G- ID
-      const STORAGE_KEY = "rg_cookie_consent_v1";
-      let gaLoaded = false;
-
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        window.dataLayer.push(arguments);
-      }
-
-      // Default consent to denied before user choice
-      gtag("consent", "default", {
-        analytics_storage: "denied",
-        ad_storage: "denied",
-        ad_user_data: "denied",
-        ad_personalization: "denied"
-      });
-
-      function loadGoogleAnalytics() {
-        if (gaLoaded || !GA_MEASUREMENT_ID || GA_MEASUREMENT_ID === "G-XXXXXXXXXX") {
-          return;
-        }
-        gaLoaded = true;
-
-        const script = document.createElement("script");
-        script.async = true;
-        script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA_MEASUREMENT_ID);
-        document.head.appendChild(script);
-
-        gtag("js", new Date());
-        gtag("config", GA_MEASUREMENT_ID, { anonymize_ip: true });
-      }
-
-      function applyConsent(choice) {
-        const granted = choice === "granted";
-        gtag("consent", "update", {
-          analytics_storage: granted ? "granted" : "denied"
-        });
-        if (granted) {
-          loadGoogleAnalytics();
-        }
-      }
-
-      const banner = document.getElementById("rg-cookie-banner");
-      const acceptBtn = document.getElementById("rg-cookie-accept");
-      const declineBtn = document.getElementById("rg-cookie-decline");
-      const savedChoice = localStorage.getItem(STORAGE_KEY);
-
-      if (savedChoice === "granted" || savedChoice === "denied") {
-        applyConsent(savedChoice);
-      } else if (banner) {
-        banner.classList.add("is-visible");
-      }
-
-      if (acceptBtn) {
-        acceptBtn.addEventListener("click", function () {
-          localStorage.setItem(STORAGE_KEY, "granted");
-          applyConsent("granted");
-          if (banner) banner.classList.remove("is-visible");
-        });
-      }
-
-      if (declineBtn) {
-        declineBtn.addEventListener("click", function () {
-          localStorage.setItem(STORAGE_KEY, "denied");
-          applyConsent("denied");
-          if (banner) banner.classList.remove("is-visible");
-        });
-      }
-    })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QMR746NJ91');
   </script>
 
-  <script src="script.js" defer></script>
+  <script src="script.js"></script>
 </body>
 </html>
