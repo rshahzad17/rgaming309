@@ -1,8 +1,3 @@
-Here is the complete, clean style.css file. I have consolidated all previous fixes, removed duplicate media queries, and added the mobile responsiveness guards at the end to ensure the grids collapse correctly and nothing overflows horizontally.
-
-Replace your entire style.css with this:
-
-```css
 :root {
   --bg: #050505;
   --text: #f3f5f8;
