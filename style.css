@@ -214,15 +214,15 @@ header[id] {
 .hero-bg {
   position: absolute;
   inset: 0;
-  /* Layer a dark gradient over your local image so the text stays readable */
+  /* Changed "center" to "center top" below to stop the head from cutting off */
   background: linear-gradient(
       to bottom,
-      rgba(5, 5, 5, 0.7) 0%,
-      rgba(5, 5, 5, 0.4) 50%,
-      rgba(5, 5, 5, 0.9) 100%
+      rgba(5, 5, 5, 0.6) 0%,
+      rgba(5, 5, 5, 0.4) 60%,
+      rgba(5, 5, 5, 0.95) 100%
     ),
-    url("banner.jpg") center / cover no-repeat;
-  opacity: 1; /* Remove the low opacity since the gradient handles the darkening */
+    url("banner.jpg") center top / cover no-repeat;
+  opacity: 1;
   z-index: 0;
 }
 
