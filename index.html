@@ -53,7 +53,7 @@
       <h2 class="section-title">About Me</h2>
       <div class="about-grid">
         <div class="about-text">
-          <p>Welcome to <strong>RGAMING309</strong> — your ultimate destination for high-energy gaming content. Whether you're here for intense gameplay, next-gen graphics, or epic walkthroughs, we've got you covered.</p>
+          <p>Welcome to <strong>R GAMING</strong> — your ultimate destination for high-energy gaming content. Whether you're here for intense gameplay, next-gen graphics, or epic walkthroughs, we've got you covered.</p>
           <p>We dive into the latest and greatest in the world of gaming, featuring PS5, Call of Duty, futuristic adventures, and much more.</p>
           <p>From official trailers to full playthroughs, RGaming309 brings studio-quality coverage to fans who want to see the newest titles in action.</p>
           <div class="about-stats">
@@ -231,16 +231,43 @@
             <li><span>📺</span> <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener">YouTube</a></li>
           </ul>
         </div>
-        <form id="contactForm" class="contact-form">
-          <div class="form-row">
-            <input type="text" id="formName" placeholder="Your Name" required>
-            <input type="email" id="formEmail" placeholder="Your Email" required>
-          </div>
-          <input type="text" id="formSubject" placeholder="Subject">
-          <textarea id="formMessage" rows="5" placeholder="Your Message" required></textarea>
+        
+        <!-- UPDATED FORM WITH WEB3FORMS API -->
+        <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+          <input type="hidden" name="access_key" value="6bb87a58-6140-4d39-9006-2620a9e2702a">
+          <input type="text" name="name" id="formName" placeholder="Your Name" required>
+          <input type="email" name="email" id="formEmail" placeholder="Your Email" required>
+          <input type="text" name="subject" id="formSubject" placeholder="Subject">
+          <textarea name="message" id="formMessage" rows="5" placeholder="Your Message" required></textarea>
           <button type="submit" class="btn btn-primary">Send Message</button>
           <p id="formStatus" class="form-status"></p>
         </form>
+
+        <!-- Optional: Simple JS to show "Sending..." animation without backend, 
+             but the form will still send to Web3Forms successfully -->
+        <script>
+          const form = document.querySelector('form');
+          const btn = form.querySelector('button[type="submit"]');
+          const statusMsg = document.getElementById('formStatus');
+
+          form.addEventListener('submit', function(e) {
+            // e.preventDefault(); // Commented out so form submits normally to Web3Forms
+            
+            // Optional: Change button text before submit
+            const originalText = btn.innerText;
+            btn.innerText = 'Sending...';
+            btn.disabled = true;
+
+            // Reset button after submission (approx 2 seconds)
+            setTimeout(() => {
+              btn.innerText = originalText;
+              btn.disabled = false;
+              if(statusMsg) statusMsg.innerText = 'Message sent successfully!';
+            }, 2000);
+          });
+        </script>
+        <!-- End Form -->
+
       </div>
     </div>
   </section>
