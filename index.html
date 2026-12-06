@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="RGaming309 - High-energy gaming content: intense gameplay, next-gen graphics, epic walkthroughs, and official trailers. Portfolio, services, and press releases for game releases.">
-  <meta name="keywords" content="RGaming309, gaming, trailers, gameplay, Call of Duty, PS5, next-gen gaming, walkthroughs">
+  <meta name="keywords" content="RGaming309, gaming, trailers, gameplay, Call of Duty, Next-Gen, walkthroughs, Onimusha, Phantom Blade Zero, Assassin's Creed">
   <title>RGaming309 - Gaming Content & Press Releases</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="logo.png">
@@ -60,6 +60,10 @@
       background: transparent;
       color: #e5e7eb;
     }
+    #rg-cookie-terms {
+      font-size: 12px;
+      opacity: 0.8;
+    }
   </style>
 </head>
 <body>
@@ -88,10 +92,13 @@
   <header class="hero" id="home">
     <div class="hero-bg"></div>
     <div class="hero-content">
-      <img src="logo.png" alt="RGaming309" class="hero-logo" onerror="this.style.display='none';">
-      <h1 class="hero-title">RGAMING309</h1>
+      <!-- UPDATED: Logo + Text in one line, Logo is larger -->
+      <div class="hero-title-wrapper">
+        <img src="logo.png" alt="RGaming309" class="hero-logo large-logo" onerror="this.style.display='none';">
+        <h1 class="hero-title">RGAMING309</h1>
+      </div>
       <p class="hero-subtitle">Your Ultimate Destination for High-Energy Gaming Content</p>
-      <p class="hero-desc">Intense gameplay. Next-gen graphics. Epic walkthroughs. Official trailers. The latest and greatest in gaming — PS5, Call of Duty, futuristic adventures & more.</p>
+      <p class="hero-desc">Intense gameplay. Next-gen graphics. Epic walkthroughs. Official trailers. The latest and greatest in gaming — Call of Duty, futuristic adventures, and more.</p>
       <div class="hero-btns">
         <a href="#portfolio" class="btn btn-primary">View Work</a>
         <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener" class="btn btn-outline">Watch Channel</a>
@@ -105,9 +112,9 @@
       <h2 class="section-title">About Me</h2>
       <div class="about-grid">
         <div class="about-text">
-          <p>Welcome to <strong>R GAMING</strong> — your ultimate destination for high-energy gaming content. Whether you're here for intense gameplay, next-gen graphics, or epic walkthroughs, we've got you covered.</p>
-          <p>We dive into the latest and greatest in the world of gaming, featuring PS5, Call of Duty, futuristic adventures, and much more.</p>
-          <p>From official trailers to full playthroughs, RGaming309 brings studio-quality coverage to fans who want to see the newest titles in action.</p>
+          <p>Welcome to <strong>RGaming309</strong> — your ultimate destination for high-energy gaming content. Whether you're here for intense gameplay, next-gen graphics, or epic walkthroughs, we've got you covered.</p>
+          <p>We dive into the latest and greatest in the world of gaming, featuring next-gen titles, futuristic adventures, and much more.</p>
+          <p>From official trailers to full playthroughs, <strong>RGaming309</strong> brings studio-quality coverage to fans who want to see the newest titles in action.</p>
           <div class="about-stats">
             <div class="stat">
               <span class="stat-num" data-target="2021">0</span>
@@ -124,7 +131,7 @@
           </div>
         </div>
         <div class="about-img">
-          <img src="logo.png" alt="R Gaming" onerror="this.parentElement.classList.add('no-logo');">
+          <img src="logo.png" alt="RGaming309" onerror="this.parentElement.classList.add('no-logo');">
           <div class="about-img-placeholder" style="display:none">R</div>
         </div>
       </div>
@@ -239,7 +246,7 @@
         <div class="service-card">
           <div class="service-icon">🎮</div>
           <h3>Gameplay Coverage</h3>
-          <p>Full gameplay and walkthroughs from launch titles and next-gen releases — PS5 and more.</p>
+          <p>Full gameplay and walkthroughs from launch titles and next-gen releases.</p>
         </div>
         <div class="service-card">
           <div class="service-icon">📰</div>
@@ -261,12 +268,14 @@
       <h2 class="section-title">Clients</h2>
       <p class="section-sub">Game titles covered & featured</p>
       <div class="clients-grid">
-        <div class="client-card"><span class="client-logo-text">Call of Duty</span><p>Modern Warfare · PS5</p></div>
+        <div class="client-card"><span class="client-logo-text">Call of Duty</span><p>Modern Warfare · Next-Gen</p></div>
         <div class="client-card"><span class="client-logo-text">Elden Ring</span><p>FromSoftware · Action RPG</p></div>
-        <div class="client-card"><span class="client-logo-text">Assassin's Creed</span><p>Mirage · Ubisoft</p></div>
+        <div class="client-card"><span class="client-logo-text">Assassin's Creed</span><p>Mirage · Black Flag Resynced · Mirage</p></div>
         <div class="client-card"><span class="client-logo-text">Resident Evil</span><p>Requiem · Capcom</p></div>
         <div class="client-card"><span class="client-logo-text">Dying Light</span><p>The Beast · Techland</p></div>
         <div class="client-card"><span class="client-logo-text">Directive 8020</span><p>Sci-Fi · Remedy</p></div>
+        <div class="client-card"><span class="client-logo-text">Onimusha</span><p>Way of the Sword · Action</p></div>
+        <div class="client-card"><span class="client-logo-text">Phantom Blade</span><p>Zero · Action RPG</p></div>
       </div>
     </div>
   </section>
@@ -310,6 +319,7 @@
         <p class="footer-tagline">High-Energy Gaming Content · Trailers · Walkthroughs · Press Releases</p>
         <div class="footer-social">
           <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener">YouTube</a>
+          <a href="terms.html" target="_blank" rel="noopener">Terms of Use</a>
         </div>
         <p class="footer-copy">© <span id="year"></span> RGaming309. All rights reserved.</p>
       </div>
@@ -324,6 +334,7 @@
     <div class="rg-cookie-actions">
       <button id="rg-cookie-decline" class="rg-cookie-btn" type="button">Decline</button>
       <button id="rg-cookie-accept" class="rg-cookie-btn" type="button">Accept</button>
+      <a href="terms.html" id="rg-cookie-terms" class="rg-cookie-btn">Terms of Use</a>
     </div>
   </div>
 
