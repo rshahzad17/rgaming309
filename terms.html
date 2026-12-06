@@ -3,66 +3,60 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terms of Use for RGaming309 website and YouTube channel content.">
   <title>Terms of Use - RGaming309</title>
-  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f9f9f9;
+    }
+    h1 { color: #d32f2f; border-bottom: 2px solid #d32f2f; padding-bottom: 10px; }
+    h2 { color: #1976d2; margin-top: 25px; }
+    p { margin-bottom: 15px; }
+    ul { margin-bottom: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: #1976d2; }
+  </style>
 </head>
 <body>
 
-  <nav class="nav" id="nav">
-    <div class="nav-container">
-      <a href="index.html" class="nav-logo">
-        <img src="logo.png" alt="RGaming309 logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-        <span class="logo-text" style="display:none">RGAMING309</span>
-      </a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="index.html#about" class="nav-link">About</a></li>
-        <li><a href="index.html#portfolio" class="nav-link">Portfolio</a></li>
-        <li><a href="index.html#services" class="nav-link">Services</a></li>
-        <li><a href="index.html#clients" class="nav-link">Clients</a></li>
-        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <h1>Terms of Use for RGaming309</h1>
+  <p>Effective Date: <span id="current-date"></span></p>
 
-  <section class="section">
-    <div class="container">
-      <h1>Terms of Use</h1>
-      <p>Last updated: December 2026</p>
-      
-      <h3>1. Acceptance of Terms</h3>
-      <p>By accessing and using the RGaming309 website, you accept and agree to be bound by the terms and provision of this agreement.</p>
+  <h2>1. Acceptance of Terms</h2>
+  <p>By accessing and using the RGaming309 website (hereinafter referred to as the "Site") and its associated YouTube channel, you accept and agree to be bound by the terms and provision of this agreement. In operating the Site, you warrant that you are over the age of 13.</p>
 
-      <h3>2. Intellectual Property</h3>
-      <p>All content provided on the website, including text, graphics, logos, images, videos, and data, is the property of RGaming309 or its content suppliers and is protected by copyright and other intellectual property laws.</p>
+  <h2>2. Intellectual Property Rights</h2>
+  <p>The Site and original content, text, displays, graphics, design elements, logos, and related images, and subject matter are the property of RGaming309 or its content suppliers and are protected by international copyright laws.</p>
 
-      <h3>3. Privacy</h3>
-      <p>We respect your privacy. For more details on how we use cookies and collect data, please refer to our Cookie Policy, which is accessible via the cookie banner on our site.</p>
+  <h2>3. Content License</h2>
+  <p>Subject to the terms of this Agreement and with no obligation to update, correct, or revise any information, RGaming309 grants you a non-exclusive, non-transferable, limited license to view and access the content available on the Site for personal, non-commercial use.</p>
 
-      <h3>4. Contact Information</h3>
-      <p>For any inquiries regarding these terms, please contact us at <a href="mailto:contact@rgaming309.com">contact@rgaming309.com</a>.</p>
-    </div>
-  </section>
+  <h2>4. User Conduct</h2>
+  <p>You agree to use the Site in accordance with these terms. You agree not to use the Site for any purpose that is unlawful or prohibited by these terms, or that may impair the functionality of the Site. You agree not to use the Site to transmit, or post, any material that is vulgar, pornographic, profane, or otherwise offensive.</p>
 
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-brand">
-          <img src="logo.png" alt="RGaming309" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-          <span class="logo-text" style="display:none">RGAMING309</span>
-        </div>
-        <p class="footer-tagline">High-Energy Gaming Content · Trailers · Walkthroughs · Press Releases</p>
-        <div class="footer-social">
-          <a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener">YouTube</a>
-          <a href="terms.html" target="_blank" rel="noopener">Terms of Use</a>
-        </div>
-        <p class="footer-copy">© <span id="year"></span> RGaming309. All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
+  <h2>5. Links to Other Web Sites</h2>
+  <p>The Site may contain links to third-party web sites. Such third-party web sites are not operated by RGaming309. Therefore, RGaming309 is not responsible for the privacy statements or other content on such third-party web sites. You acknowledge and agree that RGaming309 shall not be responsible or liable, directly or indirectly, for any loss or damage caused by your use of such third-party web sites.</p>
 
-  <script src="script.js" defer></script>
+  <h2>6. YouTube Channel Content</h2>
+  <p>The content available on the RGaming309 YouTube channel is subject to YouTube's Terms of Service and Community Guidelines. RGaming309 reserves the right to remove any content from the channel at its discretion.</p>
+
+  <h2>7. Contact Information</h2>
+  <p>If you have any questions about these Terms of Use, please contact us at <a href="mailto:contact@rgaming309.com">contact@rgaming309.com</a>.</p>
+
+  <h2>8. Changes to Terms</h2>
+  <p>We reserve the right to modify these terms at any time. Your continued use of the Site after any such changes constitutes your acceptance of the new terms.</p>
+
 </body>
 </html>
+```
+
+<tool_call>
+<function=file_write>
+<parameter=path>
+script.js
