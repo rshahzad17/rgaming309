@@ -98,3 +98,31 @@
   background: var(--primary);
   color: #fff;
 }
+
+/* ===== MOBILE FIXES ===== */
+@media (max-width: 768px) {
+  /* Force grids to single column, overriding any auto-fit issues */
+  .services-grid,
+  .clients-grid,
+  .portfolio-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  /* Prevent the hero title from overflowing */
+  .hero-title {
+    font-size: 2rem !important;
+    word-break: break-word;
+  }
+
+  /* Ensure the hero background doesn't push content down */
+  .hero {
+    min-height: auto !important;
+    padding: 100px 20px 60px !important;
+  }
+
+  /* Fix any horizontal overflow from the banner image */
+  body {
+    overflow-x: hidden;
+  }
+}
