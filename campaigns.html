@@ -7,23 +7,105 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="logo.png">
   <style>
-    /* Inline styles for the campaign page to keep things simple */
-    .campaign-list { display: flex; flex-direction: column; gap: 24px; margin-top: 32px; }
-    .campaign-item { display: flex; gap: 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; align-items: flex-start; flex-wrap: wrap; }
-    .campaign-item img { width: 200px; height: auto; border-radius: 8px; object-fit: cover; }
-    .campaign-content { flex: 1; min-width: 250px; }
-    .campaign-content h3 { font-size: 1.4rem; margin-bottom: 8px; color: var(--text); }
-    .campaign-content .dev { color: var(--accent-start); font-weight: 600; font-size: 0.9rem; text-transform: uppercase; margin-bottom: 12px; display: block; }
-    .campaign-content p { color: var(--muted); font-size: 0.95rem; margin-bottom: 16px; line-height: 1.5; }
-    .campaign-meta { display: flex; gap: 16px; font-size: 0.85rem; color: var(--muted); margin-bottom: 16px; flex-wrap: wrap; }
-    .campaign-meta span { background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; }
-    .campaign-btn { display: inline-block; padding: 10px 20px; background: var(--primary); color: #fff; text-decoration: none; border-radius: 6px; font-weight: 600; font-size: 0.9rem; transition: background 0.2s; }
-    .campaign-btn:hover { background: var(--accent-start); color: #000; }
+    /* Inline styles specifically for the campaigns page */
+    .campaign-list { 
+      display: flex; 
+      flex-direction: column; 
+      gap: 24px; 
+      margin-top: 32px; 
+    }
+    
+    .campaign-item { 
+      display: flex; 
+      gap: 24px; 
+      background: var(--surface); 
+      border: 1px solid var(--border); 
+      border-radius: var(--radius); 
+      padding: 24px; 
+      align-items: flex-start; 
+      flex-wrap: wrap; 
+    }
+    
+    /* Updated image styles so the 16:9 YouTube thumbnail looks great */
+    .campaign-item img { 
+      width: 100%; 
+      max-width: 320px; 
+      height: auto; 
+      border-radius: 8px; 
+      object-fit: cover; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    
+    .campaign-content { 
+      flex: 1; 
+      min-width: 250px; 
+    }
+    
+    .campaign-content h3 { 
+      font-size: 1.4rem; 
+      margin-bottom: 8px; 
+      color: var(--text); 
+    }
+    
+    .campaign-content .dev { 
+      color: var(--accent-start); 
+      font-weight: 600; 
+      font-size: 0.9rem; 
+      text-transform: uppercase; 
+      margin-bottom: 12px; 
+      display: block; 
+    }
+    
+    .campaign-content p { 
+      color: var(--muted); 
+      font-size: 0.95rem; 
+      margin-bottom: 16px; 
+      line-height: 1.5; 
+    }
+    
+    .campaign-meta { 
+      display: flex; 
+      gap: 16px; 
+      font-size: 0.85rem; 
+      color: var(--muted); 
+      margin-bottom: 16px; 
+      flex-wrap: wrap; 
+    }
+    
+    .campaign-meta span { 
+      background: rgba(255,255,255,0.05); 
+      padding: 4px 10px; 
+      border-radius: 4px; 
+    }
+
+    /* Highlight the "In Progress" status */
+    .campaign-meta span:nth-child(1) {
+      background: rgba(234, 179, 8, 0.15);
+      color: #eab308;
+      border: 1px solid rgba(234, 179, 8, 0.3);
+    }
+    
+    .campaign-btn { 
+      display: inline-block; 
+      padding: 10px 20px; 
+      background: var(--primary); 
+      color: #fff; 
+      text-decoration: none; 
+      border-radius: 6px; 
+      font-weight: 600; 
+      font-size: 0.9rem; 
+      transition: background 0.2s; 
+    }
+    
+    .campaign-btn:hover { 
+      background: var(--accent-start); 
+      color: #000; 
+    }
   </style>
 </head>
 <body>
 
-  <!-- Navigation (same as index.html) -->
+  <!-- Navigation -->
   <nav class="nav" id="nav">
     <div class="nav-container">
       <a href="index.html" class="nav-logo">
@@ -35,7 +117,7 @@
         <li><a href="index.html#portfolio" class="nav-link">Portfolio</a></li>
         <li><a href="index.html#services" class="nav-link">Services</a></li>
         <li><a href="index.html#clients" class="nav-link">Clients</a></li>
-        <li><a href="campaigns.html" class="nav-link">Recent Campaigns</a></li>
+        <li><a href="campaigns.html" class="nav-link" style="color: var(--accent-start);">Recent Campaigns</a></li>
         <li><a href="index.html#contact" class="nav-link">Contact</a></li>
       </ul>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
@@ -51,9 +133,12 @@
         <p class="section-sub">Games and studios I've recently partnered with</p>
 
         <div class="campaign-list">
+          
           <!-- Dice Mice Campaign -->
           <div class="campaign-item">
-            <img src="https://shared.steamstatic.com/store_item_assets/steam/apps/1552280/header.jpg" alt="Dice Mice Header">
+            <!-- New Thumbnail Image -->
+            <img src="dice-mice-thumb.jpg" alt="Dice Mice Gameplay Thumbnail">
+            
             <div class="campaign-content">
               <span class="dev">Pipedream Studio</span>
               <h3>Dice Mice Key Giveaway</h3>
@@ -65,10 +150,11 @@
                 <span>Deadline: Jan 1, 2027</span>
               </div>
 
-              <!-- Placeholder for video link -->
+              <!-- Placeholder for video link: Change href="#" to your YouTube link when ready -->
               <a href="#" class="campaign-btn" id="dice-mice-video-link">Watch Gameplay (Video Coming Soon)</a>
             </div>
           </div>
+
         </div>
 
       </div>
