@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recent Campaigns - RGaming309</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="logo.png">
+  <style>
+    /* Inline styles for the campaign page to keep things simple */
+    .campaign-list { display: flex; flex-direction: column; gap: 24px; margin-top: 32px; }
+    .campaign-item { display: flex; gap: 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; align-items: flex-start; flex-wrap: wrap; }
+    .campaign-item img { width: 200px; height: auto; border-radius: 8px; object-fit: cover; }
+    .campaign-content { flex: 1; min-width: 250px; }
+    .campaign-content h3 { font-size: 1.4rem; margin-bottom: 8px; color: var(--text); }
+    .campaign-content .dev { color: var(--accent-start); font-weight: 600; font-size: 0.9rem; text-transform: uppercase; margin-bottom: 12px; display: block; }
+    .campaign-content p { color: var(--muted); font-size: 0.95rem; margin-bottom: 16px; line-height: 1.5; }
+    .campaign-meta { display: flex; gap: 16px; font-size: 0.85rem; color: var(--muted); margin-bottom: 16px; flex-wrap: wrap; }
+    .campaign-meta span { background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 4px; }
+    .campaign-btn { display: inline-block; padding: 10px 20px; background: var(--primary); color: #fff; text-decoration: none; border-radius: 6px; font-weight: 600; font-size: 0.9rem; transition: background 0.2s; }
+    .campaign-btn:hover { background: var(--accent-start); color: #000; }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation (same as index.html) -->
+  <nav class="nav" id="nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.png" alt="RGaming309 logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <span class="logo-text" style="display:none">RGAMING309</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+        <li><a href="index.html#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="index.html#services" class="nav-link">Services</a></li>
+        <li><a href="index.html#clients" class="nav-link">Clients</a></li>
+        <li><a href="campaigns.html" class="nav-link">Recent Campaigns</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main" style="padding-top: calc(var(--nav-h) + 40px);">
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Recent Campaigns</h1>
+        <p class="section-sub">Games and studios I've recently partnered with</p>
+
+        <div class="campaign-list">
+          <!-- Dice Mice Campaign -->
+          <div class="campaign-item">
+            <img src="https://shared.steamstatic.com/store_item_assets/steam/apps/1552280/header.jpg" alt="Dice Mice Header">
+            <div class="campaign-content">
+              <span class="dev">Pipedream Studio</span>
+              <h3>Dice Mice Key Giveaway</h3>
+              <p>Dice Mice is a fast-paced arcade puzzle game inspired by classic 90s gameplay. Score massive combos or better yet, steal them from your opponents. Choose a mouse and roll some dice.</p>
+              
+              <div class="campaign-meta">
+                <span>Status: In Progress</span>
+                <span>Key Received: Yes</span>
+                <span>Deadline: Jan 1, 2027</span>
+              </div>
+
+              <!-- Placeholder for video link -->
+              <a href="#" class="campaign-btn" id="dice-mice-video-link">Watch Gameplay (Video Coming Soon)</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="logo.png" alt="RGaming309" class="footer-logo" onerror="this.style.display='none';">
+          <p class="footer-text">Your ultimate destination for high-energy gaming content.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#portfolio">Portfolio</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#clients">Clients</a></li>
+            <li><a href="campaigns.html">Recent Campaigns</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Social</h4>
+          <ul>
+            <li><a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="https://www.instagram.com/rshahzad17/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> RGaming309. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
