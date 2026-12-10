@@ -26,7 +26,7 @@
       flex-wrap: wrap; 
     }
     
-    /* Updated image styles so the 16:9 YouTube thumbnail looks great */
+    /* Image styles so the 16:9 YouTube thumbnails look great */
     .campaign-item img { 
       width: 100%; 
       max-width: 320px; 
@@ -78,11 +78,18 @@
       border-radius: 4px; 
     }
 
-    /* Highlight the "In Progress" status */
+    /* Highlight the "In Progress" status (Yellow) */
     .campaign-meta span:nth-child(1) {
       background: rgba(234, 179, 8, 0.15);
       color: #eab308;
       border: 1px solid rgba(234, 179, 8, 0.3);
+    }
+
+    /* Highlight the "Completed" status (Green) */
+    .status-completed {
+      background: rgba(34, 197, 94, 0.15) !important;
+      color: #22c55e !important;
+      border: 1px solid rgba(34, 197, 94, 0.3) !important;
     }
     
     .campaign-btn { 
@@ -134,22 +141,46 @@
 
         <div class="campaign-list">
           
-          <!-- Dice Mice Campaign -->
+          <!-- 1. Stick Wars Campaign -->
           <div class="campaign-item">
-            <!-- New Thumbnail Image -->
+            <!-- Using the YouTube thumbnail directly from your video link -->
+            <img src="https://i.ytimg.com/vi/Q7jO4Vr0C2A/hqdefault.jpg" alt="Stick Wars Gameplay Thumbnail">
+            
+            <div class="campaign-content">
+              <span class="dev">Stick Wars Team</span>
+              <h3>Stick Wars: The Laneborn</h3>
+              <p>Stick Wars: The Laneborn is a retro-style 2D stickman strategy game. Command your stick army across dynamic lanes, outmaneuver the enemy, and claim victory in fast-paced tactical battles.</p>
+              
+              <div class="campaign-meta">
+                <!-- The class "status-completed" makes this tag green -->
+                <span class="status-completed">Status: Video Published</span>
+                <span>Key Received: Yes</span>
+                <span>Deadline: Jan 7, 2027</span>
+              </div>
+
+              <!-- Video Link is now active -->
+              <a href="https://youtu.be/Q7jO4Vr0C2A" target="_blank" rel="noopener noreferrer" class="campaign-btn">Watch Gameplay ▶</a>
+            </div>
+          </div>
+
+          <!-- 2. Dice Mice Campaign -->
+          <div class="campaign-item">
+            <!-- Local thumbnail image -->
             <img src="dice-mice-thumb.jpg" alt="Dice Mice Gameplay Thumbnail">
             
             <div class="campaign-content">
               <span class="dev">Pipedream Studio</span>
-              <h3>Dice Mice: Gamosy Campaign</h3>
+              <h3>Dice Mice Key Giveaway</h3>
               <p>Dice Mice is a fast-paced arcade puzzle game inspired by classic 90s gameplay. Score massive combos or better yet, steal them from your opponents. Choose a mouse and roll some dice.</p>
               
               <div class="campaign-meta">
-                <span>Status: Completed</span>
-                </div>
+                <span>Status: In Progress</span>
+                <span>Key Received: Yes</span>
+                <span>Deadline: Jan 1, 2027</span>
+              </div>
 
               <!-- Placeholder for video link: Change href="#" to your YouTube link when ready -->
-              <a href="https://youtu.be/tp_xn8y7fVI#" class="campaign-btn" id="dice-mice-video-link">Watch Gameplay</a>
+              <a href="#" class="campaign-btn" id="dice-mice-video-link">Video Coming Soon...</a>
             </div>
           </div>
 
@@ -171,10 +202,10 @@
           <h4>Quick Links</h4>
           <ul>
             <li><a href="index.html#about">About</a></li>
-            <li><a href="campaigns.html">Recent Campaigns</a></li>
             <li><a href="index.html#portfolio">Portfolio</a></li>
             <li><a href="index.html#services">Services</a></li>
             <li><a href="index.html#clients">Clients</a></li>
+            <li><a href="campaigns.html">Recent Campaigns</a></li>
             <li><a href="index.html#contact">Contact</a></li>
           </ul>
         </div>
@@ -182,6 +213,7 @@
           <h4>Social</h4>
           <ul>
             <li><a href="https://www.youtube.com/@RGaming309" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+            <li><a href="https://www.instagram.com/rshahzad17/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
           </ul>
         </div>
       </div>
